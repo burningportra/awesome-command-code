@@ -50,6 +50,9 @@
 - [MCP](#mcp)
 - [Built with Command Code](#built-with-command-code)
 - [Articles &amp; Community](#articles--community)
+- [Deals &amp; Pricing](#deals--pricing)
+- [Tweets, Talks &amp; Press](#tweets-talks--press)
+- [Reddit &amp; Community](#reddit--community)
 - [Contributing](#contributing)
 
 </details>
@@ -170,6 +173,32 @@ Write your rules once, sync them to Command Code alongside other agents.
 
 - [OpenAgents — Command Code teardown](https://github.com/OpenAgentsInc/openagents/blob/main/docs/teardowns/2026-07-16-command-code-teardown.md) — Technical teardown of the agent.
 - [skillsllm.com — command-code](https://skillsllm.com/skill/command-code) — Third-party directory entry.
+
+## Deals & Pricing
+
+Command Code sells only through [commandcode.ai](https://commandcode.ai) — no resellers, no third-party lifetime deals. The real "deals" are rotating **model discounts** stacked on top of credits that never expire.
+
+- 💳 [Pricing](https://commandcode.ai/pricing) — All plans **plus the live model deals** (e.g. DeepSeek V4 Pro "4× usage", free/near-free open models — offers change often).
+- 🚀 [Go plan](https://commandcode.ai/docs/plans/go) — **$1/month** with $10 of pooled credits (stretches much further on discounted open models).
+- ⚡ [Pro & Max plans](https://commandcode.ai/docs/plans/pro-max) — Higher credit tiers for heavy use.
+- 📊 [Pricing & limits](https://commandcode.ai/docs/resources/pricing-limits) — How credits, rate limits, and model pricing work.
+
+## Tweets, Talks & Press
+
+- 🐦 [@MrAhmadAwais](https://x.com/MrAhmadAwais) — Founder & CEO; the best running feed of Command Code updates.
+- 🐦 [Tweet: "Next week's gonna be crazy for all we've planned to launch at Command Code"](https://x.com/MrAhmadAwais/status/2083324382244663494).
+- 📣 [Launch: "Introducing Command Code — Frontier AI Coding Agent with Taste"](https://commandcode.ai/launch).
+- 💼 [$5M seed announcement](https://www.linkedin.com/posts/mrahmadawais_big-announcement-command-code-has-raised-activity-7432470533570723840-OGT2) — Led by Preston-Werner Ventures (GitHub co-founder Tom Preston-Werner).
+- 🎥 [Talk: "Developing Taste in Coding Agents — Applied Meta Neuro-Symbolic RL"](https://www.youtube.com/watch?v=kWOQS3XPZ10) — Ahmad Awais on how `taste-1` works.
+
+## Reddit & Community
+
+Command Code is new (public launch early 2026), so there isn't a single canonical mega-thread yet — these live searches surface the newest discussion, and the subreddits are where it tends to come up.
+
+- 🔎 [Reddit — all "commandcode.ai" mentions](https://www.reddit.com/search/?q=commandcode.ai&sort=top) · [broader "command code" agent search](https://www.reddit.com/search/?q=%22command%20code%22%20coding%20agent&sort=top)
+- 💬 [r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/) · [r/vibecoding](https://www.reddit.com/r/vibecoding/) · [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) — where terminal coding-agent threads land.
+
+> Know a big thread that belongs here? [Open a PR](CONTRIBUTING.md) with the link.
 
 ## Contributing
 
