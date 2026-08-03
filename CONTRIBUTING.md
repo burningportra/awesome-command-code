@@ -12,8 +12,10 @@ Anything that violates the [Command Code Terms of Service](https://commandcode.a
 
 ## Guidelines
 
-- **One entry per line**, in the format: `` - [name](url) — short description. ``
+- **One entry per line**, in the format: `` - [name](url) - Short description. `` (plain hyphen separator, description starts with a capital letter and ends with a period).
+- **Every link appears once.** Don't add an entry whose URL is already linked elsewhere in the README.
 - Put the entry in the **right section**. If it's a native TypeScript **mod**, it goes under Mods — not Skills.
+- CI runs [awesome-lint](https://github.com/sindresorhus/awesome-lint) on every PR; run `npx awesome-lint` locally before submitting.
 - **It must be real and usable.** A working repo with a README that a reader can actually install or learn from. No placeholders, empty repos, or "coming soon".
 - **Be accurate.** Describe what the resource does, not what it aspires to. Don't inflate.
 - **Alphabetical or by usefulness** within a section; keep the most useful near the top.
