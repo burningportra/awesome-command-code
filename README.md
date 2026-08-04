@@ -93,6 +93,7 @@ Mods are the native TypeScript plugin system — the most Command-Code-specific 
 - [spell-checker](https://github.com/dthyresson/spell-checker) - Checks spelling as you work, with a `/spell-test` command.
 - [cmd-threadline](https://github.com/mdeloughry/cmd-threadline) - Persistent orientation card (goal, just did, next, needs you) that cuts cognitive load in long sessions.
 - [cmd-mod-graphify](https://github.com/m4t0t0/cmd-mod-graphify) - Deterministic codebase knowledge-graph indexing and architecture exploration via Graphify.
+- [command-code-mods](https://github.com/dthyresson/command-code-mods) - Collection of minimal, readable example mods (`hooku`, `clock`, `tamagotchi`, `weather`) demonstrating most of the mod API.
 - [cmd-mod-hi](https://www.npmjs.com/package/cmd-mod-hi) - Demo mod that intercepts input and custom-renders a roast when you type "hi".
 
 ## Agents
