@@ -88,6 +88,7 @@ Command Code implements the open Agent Skills standard, so cross-agent skill pac
 
 Mods are the native TypeScript plugin system — the most Command-Code-specific extension format.
 
+- [cmd-prompt-suggester](https://github.com/burningportra/cmd-prompt-suggester) - A pi-prompt-suggester port that suggests your likely next prompt after each response, via the Command Code Provider API, with `/j` to accept.
 - [erd-mod](https://github.com/dthyresson/erd-mod) - Parses SQL schema files into Entity-Relationship Diagrams, with schema inspection slash commands.
 - [hex-color-swatch-mod](https://github.com/dthyresson/hex-color-swatch-mod) - Renders true-color ANSI swatches for hex colors, inline in input and output.
 - [spell-checker](https://github.com/dthyresson/spell-checker) - Checks spelling as you work, with a `/spell-test` command.
